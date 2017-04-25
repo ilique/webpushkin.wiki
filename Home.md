@@ -1,3 +1,5 @@
+### [Описание на русском](https://github.com/ilique/webpushkin/wiki/Описание)
+
 # What can Pushkin do
 
 * run network services, i.e. run sets of commands on sets of devices
